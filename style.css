@@ -651,7 +651,7 @@ footer h4 {
   line-height: 40px;
 }
 .column a:hover {
-  color: #ffca42;
+  color: hsl(43, 100%, 63%);
 }
 .touch {
   margin-left: 70px;
